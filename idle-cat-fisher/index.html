@@ -20,7 +20,7 @@
 <body>
 
 <h1>Idle Cat Fisher – Privacy Policy</h1>
-<p class="updated">Last updated: December 27, 2026</p>
+<p class="updated">Last updated: December 30, 2026</p>
 
 <p>Idle Cat Fisher: Fishing Game ("the Game") is developed and published by Göktuğ Taş ("we", "us").
 For any question about this policy or your data, contact us at
@@ -41,19 +41,25 @@ For any question about this policy or your data, contact us at
       <td>To deliver what you bought, check that the purchase is genuine and measure sales</td></tr>
 </table>
 <p>Your game progress, settings, nickname and the IDs of delivered purchases are stored on your device.
-The leaderboard in the current version runs on your device; your nickname is not sent to other players.
 We do not ask for your name, email address, contacts, photos or precise location.</p>
+
+<h2>Leaderboard</h2>
+<p>The leaderboard is online. The Game sends your in-game nickname and the highest stage you have reached to our server
+on Google Firebase, together with a random player ID created for this purpose. Other players can see your nickname and
+stage on the leaderboard. You can change your nickname in the Game at any time, so please do not use your real name.
+To have your entry deleted, email <a href="mailto:info@litstudio.games">info@litstudio.games</a>.</p>
 
 <h2>Purchases</h2>
 <p>Apple (App Store) or Google (Google Play) takes the payment; we never receive your card or bank details.
-To check a purchase, the Game sends the product, transaction ID and store receipt to our server, which runs on
-Google Cloud. The server uses them only for that check and does not keep them in a database; Google Cloud keeps
-ordinary request logs.</p>
+To check a purchase, the Game sends the product, transaction ID, store receipt and a random installation ID to our
+server, which runs on Google Cloud. The server keeps a record of the transaction ID, product, platform and installation
+ID so that the same purchase cannot be used twice. It does not keep the store receipt. Google Cloud keeps ordinary
+request logs.</p>
 
 <h2>Who processes the data</h2>
 <p>We use the following services. They receive some of the data above and handle it under their own privacy policies:</p>
 <ul>
-  <li><strong>Google Firebase</strong> (analytics, crash reports, game configuration) &mdash;
+  <li><strong>Google Firebase</strong> (analytics, crash reports, game configuration, leaderboard, purchase records) &mdash;
       <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
   <li><strong>AppsFlyer</strong> (install and ad measurement) &mdash;
       <a href="https://www.appsflyer.com/legal/privacy-policy/">appsflyer.com/legal/privacy-policy</a></li>
@@ -98,7 +104,9 @@ crash reports, and on performing our agreement with you for delivering and check
   <li>Crash reports in Firebase Crashlytics: up to 90 days.</li>
   <li>AppsFlyer: user-level measurement data for a limited period that depends on the ad partner; aggregated
       reports for up to 25 months.</li>
-  <li>Purchase check server: request logs only, kept by Google Cloud for a limited period.</li>
+  <li>Leaderboard entry: until you ask us to delete it or the leaderboard is closed.</li>
+  <li>Purchase records: as long as needed to prevent the same purchase from being used twice. Request logs are kept by
+      Google Cloud for a limited period.</li>
   <li>Advertising partners keep data under their own policies listed above.</li>
   <li>Data stored on your device is removed when you delete the Game.</li>
 </ul>
